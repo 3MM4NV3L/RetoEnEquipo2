@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ControlCerv - Gestión Inteligente para Cervecerías Artesanales</title>
+    <meta name="description" content="Sistema de gestión FIFO y tienda online para cervecerías artesanales. Reduce pérdidas por caducidad y aumenta tus ventas.">
+    
+    <!-- RUTAS FLASK PARA ARCHIVOS ESTÁTICOS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/reset.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <span class="logo-icon">🍻</span>
+                <span class="logo-text">ContrólCerv</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#features">Características</a></li>
+                <li><a href="#benefits">Beneficios</a></li>
+                <li><a href="#how-it-works">Cómo Funciona</a></li>
+                <li><a href="#contact" class="nav-cta">Comenzar</a></li>
+            </ul>
+            <button class="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Transforma la Gestión de tu Cervecería Artesanal</h1>
+                <p class="hero-subtitle">Sistema automatizado + Tienda Online + Control de inventario. Todo en una sola plataforma.</p>
+                <div class="hero-cta">
+                    <button class="cta-button primary">Probar Gratis</button>
+                    <button class="cta-button secondary">Ver Demo</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">-30%</span>
+                        <span class="stat-label">Pérdidas por caducidad</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">+20%</span>
+                        <span class="stat-label">Aumento en ventas</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Disponible</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    <span>📱 Dashboard ControlCerv</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Características Principales</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>Gestión FIFO Automatizada</h3>
+                    <p>Control inteligente de inventario por fechas de caducidad. Nunca más pierdas productos vencidos.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛒</div>
+                    <h3>Tienda Online Integrada</h3>
+                    <p>Vende tus cervezas online con catálogo personalizado y gestión de pedidos automática.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>Alertas Inteligentes</h3>
+                    <p>Notificaciones proactivas de productos próximos a vencer y stock bajo.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Reportes en Tiempo Real</h3>
+                    <p>Dashboard con métricas de ventas, rotación de inventario y rendimiento de productos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">Beneficios para tu Cervecería</h2>
+            <div class="benefits-content">
+                <div class="benefit-item">
+                    <h3>💰 Reduce Pérdidas</h3>
+                    <p>Hasta 30% menos de merma por caducidad con nuestro sistema FIFO automatizado.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>🚀 Aumenta Ventas</h3>
+                    <p>Tienda online integrada que te permite vender 24/7 sin complicaciones.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>⏱️ Ahorra Tiempo</h3>
+                    <p>Automatización de procesos que te libera para enfocarte en crear cerveza excepcional.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>📈 Toma Mejores Decisiones</h3>
+                    <p>Data en tiempo real sobre qué productos tienen mejor rotación y rentabilidad.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">Cómo Funciona ControlCerv</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Registra tus Lotes</h3>
+                    <p>Ingresa fechas de producción y caducidad de cada lote de cerveza.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Control Automatizado</h3>
+                    <p>El sistema prioriza automáticamente la venta de productos más antiguos.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Recibe Alertas</h3>
+                    <p>Notificaciones inteligentes sobre productos próximos a vencer.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Analiza y Crece</h3>
+                    <p>Reportes detallados para optimizar tu producción y ventas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>¿Listo para Transformar tu Cervecería?</h2>
+            <p>Únete a las cervecerías artesanales que ya están usando ControlCerv</p>
+            <button class="cta-button large">Comenzar Ahora</button>
+        </div>
+    </section>
+
+    <section id="breweries" class="breweries-section">
+        <div class="container">
+            <h2 class="section-title">Nuestros Clientes: Cervecerías Artesanales</h2>
+            <p class="section-subtitle">Inspírate con estas cervecerías que usan sistemas similares a ContrólCerv</p>
+        
+            <div class="breweries-grid" id="breweries-container">
+                <div class="loading">Cargando cervecerías...</div>
+            </div>
+        
+            <div class="breweries-cta">
+                <p>¿Quieres que tu cervecería aparezca aquí?</p>
+                <button class="cta-button" onclick="scrollToContact()">Contáctanos</button>
+            </div>
+        </div>
+    </section>
+
+<script>
+function scrollToContact() {
+    document.getElementById('contact').scrollIntoView({
+        behavior: 'smooth'
+    });
+}
+</script>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <span class="logo-icon">🍻</span>
+                        <span class="logo-text">ControlCerv</span>
+                    </div>
+                    <p>Gestión inteligente para cervecerías artesanales</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>info@controlcerv.com</p>
+                    <p>Quito, Ecuador</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <p>Términos de Servicio</p>
+                    <p>Política de Privacidad</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ControlCerv. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- RUTA FLASK PARA JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
